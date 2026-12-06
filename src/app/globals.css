@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Odibee+Sans&family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500;1,600&display=swap');
+@import "tailwindcss";
+
+/* Clash Display Local Fonts */
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-Extralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/ClashDisplay-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --border: #e4e4e7;
+  --accent: #9333ea;
+  --accent-foreground: #ffffff;
+}
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-clash: 'Clash Display', 'Outfit', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-aldrich: 'Aldrich', sans-serif;
+  --font-mono: 'Aldrich', monospace;
+  --font-odibee: 'Odibee Sans', sans-serif;
+  --font-signature: 'Great Vibes', cursive;
+  --font-caption: 'Playfair Display', Georgia, serif;
+}
+
+html {
+  color-scheme: light;
+  background-color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: -30px;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--foreground);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+.font-clash {
+  font-family: 'Clash Display', 'Outfit', sans-serif !important;
+  letter-spacing: 1px;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+.font-outfit {
+  font-family: 'Outfit', sans-serif !important;
+}
+
+.font-aldrich {
+  font-family: 'Aldrich', sans-serif !important;
+}
+
+.font-odibee {
+  font-family: 'Odibee Sans', sans-serif !important;
+}
+
+/* Custom light scrollbar with purple accent */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #acacac;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1D42F2;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9333ea;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
+
+/* Infinite Marquee Animations */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 32s linear infinite;
+}
+
+/* Selection style */
+::selection {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
+
+/* Subtle Editorial Dot Grid Background */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(29, 66, 242, 0.16) 1.25px, transparent 1.25px);
+  background-size: 36px 36px;
+  background-position: center top;
+}
