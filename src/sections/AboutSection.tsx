@@ -25,9 +25,12 @@ export default function AboutSection({ onOpenVideo }: AboutSectionProps) {
               </h2>
             </div>
 
-            <h3 className="font-clash font-bold text-[#1D42F2] text-2xl sm:text-3xl tracking-tight lg:mb-4">
-              Visual Storyteller &amp; Editor
+            <h3 className="font-clash font-bold text-[#1D42F2] text-2xl sm:text-3xl tracking-tight mb-2">
+              Hi, I&rsquo;m Kushi!
             </h3>
+            <p className="font-clash font-semibold text-black/80 text-xs sm:text-sm md:text-base tracking-wide lg:mb-4">
+              Video Editor | Content Creator | Social Media Enthusiast
+            </p>
           </div>
 
           {/* ——— 2. OVERLAPPING PHOTO CARDS ——— */}
@@ -62,31 +65,40 @@ export default function AboutSection({ onOpenVideo }: AboutSectionProps) {
           <div className="order-3 lg:col-start-2 lg:row-start-2 lg:self-start max-w-xl mx-auto lg:mx-0 flex flex-col items-center lg:items-start text-center lg:text-left">
             {/* Paragraph 1 */}
             <p className="font-clash font-medium text-black text-md sm:text-md md:text-lg lg:text-xl leading-relaxed mb-4">
-              I help brands and creators stand out through cinematic videography, sharp photography, high-retention edits, and strategy-driven content—from raw concept to final export. I help brands and creators stand out through cinematic videography, sharp photography.
+              A video editor with 5+ years of experience and a content creator with 8+ years of experience, specialising in short-form and long-form video content, social media edits and branded visuals.
             </p>
 
             {/* Paragraph 2 */}
             <p className="font-clash font-medium text-black text-md sm:text-md md:text-lg lg:text-xl leading-relaxed mb-8">
-              I help brands and creators stand out through cinematic videography, sharp photography, high-retention.
+              I turn raw footage into engaging, well-crafted content through creative editing, visual storytelling and trend-aware execution.
             </p>
 
-            {/* Education Details */}
-            <div className="space-y-3 pt-4 border-t border-[#1D42F2]/55 w-full text-xs sm:text-sm">
+            {/* Education & Work Experience Details */}
+            <div className="space-y-4 pt-4 border-t border-[#1D42F2]/55 w-full text-xs sm:text-sm">
               <div>
                 <p className="font-clash font-bold text-[#1D42F2] tracking-[1px]">
-                  Bachelor of Engineering in Computer Science Engineering
+                  B.Sc. in Psychology
                 </p>
                 <p className="font-clash font-medium text-black text-xs sm:text-sm mt-0.5">
-                  Christ University - (2021-2025)
+                  Marudhar Kesari Jain College for Women – Vaniyambadi (2021 - 2024)
                 </p>
               </div>
 
               <div>
                 <p className="font-clash font-bold text-[#1D42F2] tracking-[1px]">
-                  Master of Business Administration
+                  Work Experience — AHIRU (Social Media Agency)
                 </p>
                 <p className="font-clash font-medium text-black text-xs sm:text-sm mt-0.5">
-                  Christ University - (2025 - 2027)
+                  Nov 2024 - Oct 2026
+                </p>
+              </div>
+
+              <div>
+                <p className="font-clash font-bold text-[#1D42F2] tracking-[1px]">
+                  Content Creation [Instagram &amp; YouTube]
+                </p>
+                <p className="font-clash font-medium text-black text-xs sm:text-sm mt-0.5">
+                  Personal Platform (2016 - Present)
                 </p>
               </div>
             </div>

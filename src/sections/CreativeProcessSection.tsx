@@ -25,7 +25,7 @@ const PROCESS_STEPS = [
     number: "04",
     title: "Review & Delivery",
     description:
-      "Fast turnaround with dedicated revision rounds, delivered via a high-speed cloud gallery ready to publish.",
+      "Fast turn-around with dedicated revision rounds, delivered via a high-speed cloud gallery ready to publish.",
   },
 ];
 
@@ -65,7 +65,7 @@ export default function CreativeProcessSection() {
                 <div className="flex flex-col items-center">
                   {/* Top Row: Step Pill */}
                   <div className="mb-3.5 sm:mb-6">
-                    <span className="inline-block font-clash font-extrabold text-[10px] sm:text-xs tracking-widest bg-[#1D42F2] text-[#C7E72B] px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full">
+                    <span className="inline-block font-clash font-extrabold text-[10px] sm:text-xs tracking-widest bg-[#1D42F2] text-white px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full">
                       STEP {step.number}
                     </span>
                   </div>

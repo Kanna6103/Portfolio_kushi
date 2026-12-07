@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
+import { CheckCircle2, ChevronDown } from "lucide-react";
 
 export default function ContactSection() {
   const [formSubmitted, setFormSubmitted] = useState(false);
@@ -203,18 +203,13 @@ export default function ContactSection() {
                     className="w-full px-4 py-3.5 rounded-xl bg-[#F3F4F6] border border-transparent text-[#111215] text-sm focus:outline-none focus:bg-white focus:border-[#1D42F2] transition-all resize-none placeholder:text-zinc-500"
                   />
 
-                  {/* Submit Pill + Arrow Circle */}
-                  <div className="pt-2">
+                  {/* Submit Button Centered */}
+                  <div className="pt-2 flex justify-center">
                     <button
                       type="submit"
-                      className="group inline-flex items-center gap-2.5 cursor-pointer"
+                      className="px-8 py-3 rounded-full bg-[#C7E72B] hover:bg-[#1D42F2] text-[#111215] hover:text-white font-clash font-bold text-xs sm:text-sm transition-colors duration-300 shadow-xs cursor-pointer"
                     >
-                      <span className="px-7 py-3 rounded-full bg-[#C7E72B] group-hover:bg-[#1D42F2] text-[#111215] group-hover:text-white font-clash font-bold text-xs sm:text-sm transition-colors duration-300 shadow-xs">
-                        Send Message
-                      </span>
-                      <span className="w-10 h-10 rounded-full bg-[#111215] group-hover:bg-[#1D42F2] text-white flex items-center justify-center transition-all duration-300 group-hover:translate-x-0.5">
-                        <ArrowRight className="w-4 h-4" />
-                      </span>
+                      Send Message
                     </button>
                   </div>
                 </form>
